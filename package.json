@@ -1,0 +1,18 @@
+{
+  "name": "laya",
+  "private": true,
+  "description": "Music downloader for Spotify and Deezer: Go API + React web UI",
+  "license": "UNLICENSED",
+  "packageManager": "pnpm@12.23.0",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "./start.sh",
+    "dev:web": "pnpm --filter laya-web dev",
+    "build": "make build",
+    "build:web": "pnpm --filter laya-web build",
+    "typecheck": "pnpm --filter laya-web typecheck",
+    "test": "make test"
+  }
+}

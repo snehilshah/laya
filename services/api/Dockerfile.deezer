@@ -1,0 +1,19 @@
+# Cloud Run image for `laya-deezer serve`.
+FROM golang:1.26-bookworm AS build
+WORKDIR /src
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    libogg-dev libvorbis-dev libflac-dev libasound2-dev pkg-config \
+    && rm -rf /var/lib/apt/lists/*
+COPY go.mod go.sum ./
+RUN go mod download
+COPY . .
+RUN CGO_ENABLED=1 go build -trimpath -ldflags="-s -w" -o /out/laya-deezer ./cmd/laya-deezer
+
+FROM debian:bookworm-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ffmpeg libogg0 libvorbis0a libvorbisenc2 libflac12 libasound2 ca-certificates \
+    && rm -rf /var/lib/apt/lists/*
+COPY --from=build /out/laya-deezer /usr/local/bin/laya-deezer
+ENV PORT=8080
+EXPOSE 8080
+ENTRYPOINT ["/usr/local/bin/laya-deezer", "serve"]

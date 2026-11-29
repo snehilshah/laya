@@ -1,0 +1,29 @@
+# Dependencies & build output
+node_modules/
+dist/
+*.tsbuildinfo
+services/api/bin/
+
+# Runtime logs from start.sh
+.run/
+*.log
+
+# Credentials / secrets (never commit)
+.env
+.env.*
+!.env.example
+*.arl
+client_id.txt
+credentials.json
+arl.json
+webapi_token.json
+
+# Downloads
+Music/
+Laya/
+
+# Editor / OS
+.DS_Store
+.vscode/
+.idea/
+.claude/settings.local.json
