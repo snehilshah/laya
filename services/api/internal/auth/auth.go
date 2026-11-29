@@ -41,7 +41,6 @@ func Login(ctx context.Context, opts Options) (*session.Session, error) {
 		Log:        opts.Log,
 		DeviceType: devicespb.DeviceType_COMPUTER,
 		DeviceId:   deviceID,
-		AppState:   &librespot.AppState{DeviceId: deviceID},
 	}
 
 	if stored != nil {
@@ -96,7 +95,6 @@ func LoginFromBlob(ctx context.Context, b BlobLogin) (*session.Session, error) {
 		Log:        b.Log,
 		DeviceType: devicespb.DeviceType_COMPUTER,
 		DeviceId:   b.DeviceID,
-		AppState:   &librespot.AppState{DeviceId: b.DeviceID},
 		Credentials: session.StoredCredentials{
 			Username: b.Username,
 			Data:     b.Data,

@@ -6,7 +6,7 @@ Laya is a music downloader for Spotify and Deezer. It opens a librespot session 
 
 ## Architecture (Go rewrite)
 
-The Go binary uses **`github.com/devgianlu/go-librespot`** (v0.7.1+) — chosen over `art-media-platform/librespot-go` because it's actively maintained, has modern auth (login5 + zeroconf), and ships v-tagged releases.
+The Go binary uses **`github.com/devgianlu/go-librespot`** (v0.10.7+) — chosen over `art-media-platform/librespot-go` because it's actively maintained, has modern auth (login5 + zeroconf), and ships v-tagged releases.
 
 ### Three Spotify channels
 
@@ -65,7 +65,7 @@ When adding new screens to `internal/tui`: The current focus of this application
 
 ## Build & run
 
-System dependencies (Linux/Debian): `libogg-dev libvorbis-dev libflac-dev libasound2-dev ffmpeg`. The `vorbis` and `flac` Go packages use cgo against these.
+System dependencies (Linux/Debian): `libogg-dev libvorbis-dev libflac-dev libmpg123-dev libasound2-dev ffmpeg`. The `vorbis`, `flac` and `mp3` Go packages use cgo against these.
 
 ```sh
 make spotify   # -> bin/laya-spotify

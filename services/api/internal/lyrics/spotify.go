@@ -28,7 +28,7 @@ func (p *SpotifyProvider) Get(ctx context.Context, q Query) (*Lyrics, error) {
 	}
 	const maxAttempts = 2
 	for attempt := 1; ; attempt++ {
-		resp, err := p.Sess.WebApi(ctx, "GET",
+		resp, err := p.Sess.Spclient().Request(ctx, "GET",
 			"/color-lyrics/v2/track/"+q.SpotifyTrackID,
 			url.Values{"format": {"json"}, "vocalRemoval": {"false"}, "market": {"from_token"}},
 			spotifyLyricsHeaders(), nil)

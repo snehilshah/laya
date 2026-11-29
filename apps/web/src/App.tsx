@@ -107,9 +107,9 @@ function JobCard({ job, onCancel, onDismiss }: { job: JobSnapshot; onCancel?: ()
 
   return (
     <div className={clsx('rounded-md border p-2 text-xs',
-      isError ? 'border-red-500/30 bg-red-500/10' : 'border-white/10 bg-white/[0.02]')}>
+      isError ? 'border-red-500/30 bg-red-500/10' : 'border-white/10 bg-white/2')}>
       <div className="flex items-start gap-2">
-        <span className={clsx('shrink-0 rounded px-1.5 py-0.5 text-[10px] font-bold uppercase', accent)}>
+        <span className={clsx('shrink-0 rounded-sm px-1.5 py-0.5 text-[10px] font-bold uppercase', accent)}>
           {svc === 'spotify' ? 'spotify' : 'deezer'}
         </span>
         <div className="flex-1 min-w-0">
@@ -137,7 +137,7 @@ function JobCard({ job, onCancel, onDismiss }: { job: JobSnapshot; onCancel?: ()
         />
       </div>
       {isError && job.error && (
-        <div className="mt-1.5 text-[11px] text-red-200 whitespace-pre-wrap break-words">
+        <div className="mt-1.5 text-[11px] text-red-200 whitespace-pre-wrap wrap-break-word">
           {job.error.message}
         </div>
       )}

@@ -185,14 +185,14 @@ export default function Search() {
       {searchErr && (
         <div className="rounded-md border border-red-500/40 bg-red-500/10 p-3 text-sm text-red-200">
           <div className="font-semibold mb-1">Failed</div>
-          <div className="whitespace-pre-wrap break-words">{searchErr}</div>
+          <div className="whitespace-pre-wrap wrap-break-word">{searchErr}</div>
         </div>
       )}
 
       <ul className="space-y-2">
         {tracks.map((t) => (
           <li key={t.id} className={clsx('flex items-center gap-3 rounded-md border border-white/10 p-3', 'hover:bg-white/5')}>
-            <img src={t.cover} alt="" className="w-12 h-12 rounded object-cover bg-white/10" loading="lazy" />
+            <img src={t.cover} alt="" className="w-12 h-12 rounded-sm object-cover bg-white/10" loading="lazy" />
             <div className="flex-1 min-w-0">
               <div className="truncate text-sm font-medium">{t.title}</div>
               <div className="truncate text-xs text-white/60">{t.artist} · {t.album}</div>

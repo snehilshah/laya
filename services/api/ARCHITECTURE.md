@@ -548,7 +548,7 @@ The web app is purely client-side: it talks to the two Cloud Run services for an
 
 ## 8. Running it locally
 
-You need: Go 1.26+, ffmpeg, Node 22+, and these C libs on Linux: `libogg-dev libvorbis-dev libflac-dev libasound2-dev` (Debian/Ubuntu names; equivalents elsewhere). The Go build uses cgo for the Vorbis and FLAC decoders.
+You need: Go 1.26+, ffmpeg, Node 24+, and these C libs on Linux: `libogg-dev libvorbis-dev libflac-dev libmpg123-dev libasound2-dev` (Debian/Ubuntu names; equivalents elsewhere). The Go build uses cgo for the Vorbis, FLAC and MP3 decoders.
 
 ### 8.1 Build the CLIs
 

@@ -258,7 +258,7 @@ func run() error {
 		Spclient:    sess.Spclient(),
 		AudioKey:    sess.AudioKey(),
 		Events:      sess.Events(),
-		CountryCode: &country,
+		CountryCode: func() string { return country },
 		// We never call SetPrimaryStream, so the audio output is
 		// unused. AudioBackend is left blank.
 	})

@@ -7,9 +7,9 @@ Music downloader for Spotify and Deezer: Go services (one per source) and a Reac
 ```sh
 # 1. System deps
 #    Debian/Ubuntu:
-sudo apt install -y libogg-dev libvorbis-dev libflac-dev libasound2-dev ffmpeg pkg-config
+sudo apt install -y libogg-dev libvorbis-dev libflac-dev libmpg123-dev libasound2-dev ffmpeg pkg-config
 #    or Homebrew/Linuxbrew:
-brew install libogg libvorbis flac alsa-lib ffmpeg pkg-config
+brew install libogg libvorbis flac mpg123 alsa-lib ffmpeg pkg-config
 
 # 2. Toolchain: Go 1.26+, Node 24+, pnpm (corepack enable)
 

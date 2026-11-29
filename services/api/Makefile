@@ -3,7 +3,7 @@
 GO ?= go
 BIN := bin
 
-# Homebrew/Linuxbrew installs the cgo audio libs (ogg, vorbis, flac, alsa)
+# Homebrew/Linuxbrew installs the cgo audio libs (ogg, vorbis, flac, mpg123, alsa)
 # outside the default pkg-config search path.
 BREW_PREFIX ?= $(or $(HOMEBREW_PREFIX),$(shell brew --prefix 2>/dev/null))
 ifneq ($(BREW_PREFIX),)

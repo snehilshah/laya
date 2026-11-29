@@ -17,19 +17,19 @@ You need three things on your computer:
 ### macOS
 
 ```sh
-brew install go ffmpeg libogg libvorbis flac
+brew install go ffmpeg libogg libvorbis flac mpg123
 ```
 
 ### Linux (Debian / Ubuntu)
 
 ```sh
-sudo apt install golang ffmpeg libogg-dev libvorbis-dev libflac-dev libasound2-dev
+sudo apt install golang ffmpeg libogg-dev libvorbis-dev libflac-dev libmpg123-dev libasound2-dev
 ```
 
 ### Linux (Fedora)
 
 ```sh
-sudo dnf install golang ffmpeg libogg-devel libvorbis-devel flac-devel alsa-lib-devel
+sudo dnf install golang ffmpeg libogg-devel libvorbis-devel flac-devel mpg123-devel alsa-lib-devel
 ```
 
 ### Windows

@@ -162,7 +162,7 @@ function Section({ title, accent, ok, children }: { title: string; accent: 'spot
   return (
     <section className="rounded-lg border border-white/10 overflow-hidden">
       <div className="flex items-center gap-3 px-4 py-3 border-b border-white/10">
-        <span className={`w-1.5 h-5 rounded-sm ${bar}`} />
+        <span className={`w-1.5 h-5 rounded-xs ${bar}`} />
         <h2 className="font-medium">{title}</h2>
         {accent !== null && (
           <span className={`ml-auto text-xs ${ok ? 'text-white/70' : 'text-red-400'}`}>

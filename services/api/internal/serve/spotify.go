@@ -195,7 +195,7 @@ func (h *SpotifyHandlers) runTrack(creds *spotifyCreds, format transcode.Format,
 			Spclient:    sess.Spclient(),
 			AudioKey:    sess.AudioKey(),
 			Events:      sess.Events(),
-			CountryCode: &country,
+			CountryCode: func() string { return country },
 		})
 		if perr != nil {
 			return fmt.Errorf("player init: %w", perr)
